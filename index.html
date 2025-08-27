@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>心寒片場 - 玩家登記</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page-welcome" class="page active">
+        <div class="welcome-container fade-in">
+            <img src="logo.png" alt="心寒片場 Logo" class="logo">
+            <button id="start-button" class="btn">開始登記</button>
+        </div>
+    </div>
+
+    <div id="page-registration" class="page">
+        <div class="registration-container">
+            <h1 id="player-title">玩家 1 / 8</h1>
+            <input type="text" id="player-name-input" placeholder="請在此輸入你的稱呼" class="name-input">
+            <div id="camera-container">
+                <video id="camera-viewfinder" autoplay playsinline></video>
+                <canvas id="photo-preview"></canvas>
+                <div class="camera-frame"></div>
+            </div>
+            <div id="action-buttons">
+                <div id="initial-capture">
+                    <button id="capture-button" class="btn capture-btn" aria-label="拍照"></button>
+                </div>
+                <div id="preview-confirm" style="display: none;">
+                    <button id="retake-button" class="btn btn-secondary">重拍</button>
+                    <button id="confirm-button" class="btn">確認，下一位</button>
+                </div>
+            </div>
+            <button id="finish-early-button" class="btn btn-link">已完成所有登記</button>
+        </div>
+    </div>
+
+    <div id="page-staff-overview" class="page">
+        <div class="staff-container">
+            <h1>已登記之玩家</h1>
+            <div id="player-grid" class="player-grid">
+                </div>
+            <div class="staff-actions">
+                <button id="download-all-button" class="btn">一鍵下載全部照片 (.zip)</button>
+                <button id="reset-all-button" class="btn btn-secondary">全部重新登記</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
